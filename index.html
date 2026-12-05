@@ -3,106 +3,145 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Poster Size Calculator for Album Cover Posters | Wall Scale</title>
-<meta name="description" content="Compare album cover posters, music posters and band posters to scale above your furniture. Find a frame that fits your wall in inches or centimeters.">
-<meta name="theme-color" content="#f5f4ee">
+<title>Poster Size & Placement Calculator for Music Posters | Wall Scale</title>
+<meta name="description" content="Plan a row of up to three album cover posters, music posters or band posters. Compare seven print sizes on a scale drawing of your wall.">
+<meta name="theme-color" content="#f5f1ea">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Wall Scale | Poster Size Calculator">
-<meta property="og:description" content="See what different music poster sizes look like above your furniture, before you hang anything.">
+<meta property="og:title" content="Wall Scale | Poster Size & Placement Calculator">
+<meta property="og:description" content="See how one, two or three music posters will fit before you hang them.">
 <style>
-:root{color-scheme:light;--ink:#172239;--soft:#4e586b;--bg:#f5f4ee;--paper:#fffefa;--line:#dedfd6;--blue:#193eb8;--blue-bg:#e9efff}
-*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.55 system-ui,-apple-system,sans-serif}a{color:var(--blue)}button,input,select{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #315df2;outline-offset:3px}
-.wrap{width:min(1120px,100% - 48px);margin:auto}.mono,.badge,.label,.brand{font-family:ui-monospace,Menlo,monospace;letter-spacing:.075em;text-transform:uppercase}.top{border-bottom:1px solid var(--line);padding:17px 0}.top .wrap,.foot-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:800;font-size:13px;letter-spacing:.11em}.mark{display:inline-grid;place-items:center;vertical-align:middle;width:22px;height:22px;background:var(--blue);color:white;margin-right:8px;border-radius:4px;line-height:1}.label{font-size:11px;color:var(--soft)}.hero{padding:42px 0 24px}.hero h1{font-size:clamp(2.5rem,6.6vw,5.25rem);letter-spacing:-.075em;line-height:1.04;margin:7px 0 12px}.hero p{margin:0;color:var(--soft);max-width:65ch}.hero .badge{color:var(--blue)}.badge{font-size:11px;font-weight:750}.tool{display:grid;grid-template-columns:310px minmax(0,1fr);gap:14px;align-items:start}.card{background:var(--paper);border:1px solid var(--line);border-radius:16px}.control{padding:20px}.control h2,.visual h2{margin:0;font-size:19px;letter-spacing:-.035em}.bar{display:flex;justify-content:space-between;align-items:center;gap:10px}.unit{display:flex;border:1px solid var(--line);border-radius:8px;padding:2px}.unit button{border:0;background:transparent;border-radius:5px;padding:4px 9px;font-size:13px}.unit button[aria-pressed=true]{background:var(--blue);color:white}
-.measure{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:17px 0 14px}.measure label,.orient{font-size:13px;font-weight:650}input,select{width:100%;margin-top:4px;border:1px solid #babeb4;border-radius:7px;background:white;padding:7px 8px;min-height:42px}input[aria-invalid=true]{border:2px solid #a93c19}.help{font-size:12px;color:var(--soft);margin:7px 0 0}.legend{margin-top:15px;display:grid;gap:6px}.preset{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;background:transparent;border:1px solid var(--line);border-radius:8px;padding:7px 8px;min-height:43px;align-items:center;font-size:13px}.preset[aria-pressed=true]{border-color:#3154c5;background:var(--blue-bg);color:#16368f}.preset span:last-child{font-size:11px}.reset{margin-top:12px;background:none;border:0;text-decoration:underline;padding:4px 0;color:var(--blue);font-size:13px}
-.visual{padding:19px;min-width:0}.stage{margin-top:13px;background:#eff0e9;border-radius:11px;overflow:hidden}.stage svg{width:100%;height:auto;display:block}.note{margin:11px 0 0;color:var(--soft);font-size:13px}.status{background:#edf1ff;color:#203b86;padding:9px 11px;border-radius:8px;margin:11px 0 0;font-size:14px;font-weight:650}.status.fail{background:#f9eee8;color:#843619}#error{font-size:13px;color:#8a371c;margin:8px 0}.info{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0 32px}.info article{padding:17px 20px}.info h2{font-size:17px;line-height:1.3;margin:0 0 6px}.info p{margin:0;color:var(--soft);font-size:14px}footer{border-top:1px solid var(--line);padding:16px 0 22px;font-size:13px;color:var(--soft)}.foot-inner a{font-weight:700}
-@media(max-width:740px){.wrap{width:min(100% - 26px,550px)}.hero{padding:29px 0 18px}.tool,.info{grid-template-columns:1fr}.visual,.control{padding:14px}.info{gap:9px;margin:14px 0 20px}.top .label{font-size:9px}.note{font-size:12px}}
-@media(prefers-reduced-motion:no-preference){.preset{transition:background .15s}}
+:root{color-scheme:light;--ink:#202a27;--muted:#505b55;--bg:#f5f1ea;--paper:#fffcf6;--line:#e1d9cb;--green:#214940;--sage:#e5eee7}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.53 system-ui,-apple-system,sans-serif}a{color:var(--green)}button,input,select{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #23675d;outline-offset:3px}[hidden]{display:none!important}.wrap{width:min(1150px,100% - 48px);margin:auto}.mono,.badge,.label,.brand{font-family:ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.085em}.top{border-bottom:1px solid var(--line);padding:16px 0}.top .wrap,.foot-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:750;font-size:13px}.mark{display:inline-grid;place-items:center;vertical-align:middle;width:24px;height:24px;background:var(--green);color:white;margin-right:8px;border-radius:4px;line-height:1}.label,.badge{font-size:11px;color:var(--muted)}.badge{font-weight:750;color:var(--green)}.hero{padding:36px 0 24px}.serif,.hero h1,.info h2{font-family:Georgia,'Times New Roman',serif;font-weight:400}.hero h1{font-size:clamp(2.42rem,5.9vw,5.05rem);letter-spacing:-.065em;line-height:1.04;margin:7px 0 12px}.hero p{margin:0;color:var(--muted);max-width:67ch}.tool{display:grid;grid-template-columns:325px minmax(0,1fr);gap:14px;align-items:start}.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 30px #594d3010;min-width:0}.control,.visual{padding:20px}.control h2,.visual h2{margin:0;font:400 25px/1.1 Georgia,serif;letter-spacing:-.045em}.bar{display:flex;justify-content:space-between;align-items:center;gap:10px}.unit,.count{display:flex;border:1px solid var(--line);border-radius:8px;padding:2px}.unit button,.count button{border:0;background:transparent;border-radius:5px;padding:4px 10px;font-size:13px;min-height:32px}.unit button[aria-pressed=true],.count button[aria-pressed=true]{background:var(--green);color:white}.measure{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px 11px;margin:17px 0 15px}.measure label,.gap label{display:flex;flex-direction:column;justify-content:space-between;gap:3px;font-size:12px;font-weight:650}.measure span,.gap span{display:inline}.measure i,.gap i{font-style:normal;color:var(--muted);font-weight:500}input,select{width:100%;border:1px solid #c9c7bc;border-radius:7px;background:#fffefa;padding:7px 8px;min-height:40px;font-size:14px}input[aria-invalid=true]{border:2px solid #9a3e26}.section{border-top:1px solid var(--line);padding-top:13px}.section h3{margin:0;font-size:14px}.slots{display:grid;gap:8px;margin:10px 0}.slot{display:grid;grid-template-columns:31px minmax(0,1fr) minmax(0,1fr);gap:6px;align-items:center}.num{font:650 11px ui-monospace,monospace;color:var(--green);background:var(--sage);width:25px;height:25px;border-radius:50%;display:grid;place-items:center}.gap{margin:0 0 10px}.reset{margin-top:5px;background:none;border:0;text-decoration:underline;text-underline-offset:3px;padding:3px 0;color:var(--green);font-size:13px}.stage{margin-top:15px;background:#ece6dc;border-radius:11px;overflow:hidden}.stage svg{width:100%;height:auto;display:block}.note{margin:10px 0 0;color:var(--muted);font-size:12px}.status{background:var(--sage);color:#254a3f;padding:10px 12px;border-radius:8px;margin:12px 0 0;font-size:14px;font-weight:650}.status.fail{background:#f9eee8;color:#843619}#error{font-size:13px;color:#8a371c;margin:8px 0}.info{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0 24px}.info article{padding:17px 20px}.info h2{font-size:22px;line-height:1.2;margin:0 0 6px;letter-spacing:-.035em}.info p{margin:0;color:var(--muted);font-size:14px}footer{border-top:1px solid var(--line);padding:15px 0 22px;font-size:13px;color:var(--muted)}.foot-inner a{font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px;white-space:nowrap}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:740px){.wrap{width:min(100% - 26px,550px)}.hero{padding:26px 0 18px}.tool,.info{grid-template-columns:1fr}.visual,.control{padding:14px}.info{gap:9px;margin:14px 0 20px}.top .label{font-size:9px}}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><span class="brand"><span class="mark" aria-hidden="true">▰</span>Wall Scale</span><span class="label">Free sizing tool</span></div></header>
+<header class="top"><div class="wrap"><span class="brand"><span class="mark" aria-hidden="true">▰</span>Wall Scale</span><span class="label">Poster layout planner</span></div></header>
 <main class="wrap">
-<div class="hero"><span class="badge">Listening room tools / 01</span><h1>Poster Size Calculator</h1><p>See how album cover posters, music posters and band posters fit above a record cabinet, desk or sofa. Compare frame sizes on the same scale before you put a nail in the wall.</p></div>
-<section class="tool" aria-label="Interactive poster size calculator">
+<div class="hero"><h1>Poster Size &amp; Placement Calculator</h1><p>Planning a wall for album cover posters, music posters or band posters? Enter your measurements, then see what one, two or three prints look like above your furniture.</p></div>
+<section class="tool" aria-label="Interactive poster layout calculator">
 <div class="card control">
-<div class="bar"><h2>Your measurements</h2><div class="unit" role="group" aria-label="Measurement unit"><button type="button" id="in" aria-pressed="true">in</button><button type="button" id="cm" aria-pressed="false">cm</button></div></div>
+<div class="bar"><h2>Plan your wall</h2><div class="unit" role="group" aria-label="Measurement unit"><button type="button" id="in" aria-pressed="true">in</button><button type="button" id="cm" aria-pressed="false">cm</button></div></div>
 <div class="measure">
-<label>Furniture width <span class="sym">(in)</span><input id="furniture" type="number" inputmode="decimal" min="1" max="300" step="any" value="48"></label>
-<label>Clear wall width <span class="sym">(in)</span><input id="width" type="number" inputmode="decimal" min="1" max="300" step="any" value="60"></label>
-<label>Clear wall height <span class="sym">(in)</span><input id="height" type="number" inputmode="decimal" min="1" max="300" step="any" value="42"></label>
-<label>Gap below frame <span class="sym">(in)</span><input id="gap" type="number" inputmode="decimal" min="0" max="300" step="any" value="6"></label></div>
-<label class="orient">Frame orientation<select id="orientation"><option value="portrait">Portrait</option><option value="landscape">Landscape</option></select></label>
-<p class="help">Choose a preset to highlight it. All three outlines share the same scale.</p>
-<div class="legend" id="sizes" role="group" aria-label="Frame sizes">
-<button type="button" class="preset" data-size="0" aria-pressed="false"><span>12 × 16 in</span><span>Compact</span></button>
-<button type="button" class="preset" data-size="1" aria-pressed="true"><span>16 × 20 in</span><span>Mid-size</span></button>
-<button type="button" class="preset" data-size="2" aria-pressed="false"><span>24 × 36 in</span><span>Large</span></button></div>
+<label><span>Furniture width <i class="sym">(in)</i></span><input id="furniture" type="number" inputmode="decimal" step="any" value="60"></label>
+<label><span>Clear wall width <i class="sym">(in)</i></span><input id="width" type="number" inputmode="decimal" step="any" value="72"></label>
+<label><span>Clear wall height <i class="sym">(in)</i></span><input id="height" type="number" inputmode="decimal" step="any" value="44"></label>
+<label><span>Gap above furniture <i class="sym">(in)</i></span><input id="gap" type="number" inputmode="decimal" step="any" value="7"></label></div>
+<div class="section"><div class="bar"><h3>Posters in a row</h3><div class="count" role="group" aria-label="Number of posters"><button type="button" data-count="1" aria-pressed="false">1</button><button type="button" data-count="2" aria-pressed="true">2</button><button type="button" data-count="3" aria-pressed="false">3</button></div></div>
+<div class="slots" id="slots"></div>
+<div class="gap" id="spacing-control"><label><span>Gap between posters <i class="sym">(in)</i></span><input id="spacing" type="number" inputmode="decimal" step="any" value="3"></label></div>
 <p id="error" role="status" hidden></p>
-<button type="button" class="reset" id="reset">Reset to example</button></div>
+<button type="button" class="reset" id="reset">Reset to example</button></div></div>
 <div class="card visual">
-<div class="bar"><h2>Wall preview</h2><span class="badge">Drawn to scale</span></div>
-<div class="stage"><svg id="stage" viewBox="0 0 660 415" role="img" aria-labelledby="diagram-title diagram-desc"><title id="diagram-title">Poster and furniture size comparison</title><desc id="diagram-desc">A 16 by 20 inch frame is selected above a 48 inch cabinet.</desc><defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M 18 0 L 0 0 0 18" fill="none" stroke="#daddd2" stroke-width="1"/></pattern></defs><rect width="660" height="415" fill="url(#grid)"/><g id="drawing"></g></svg></div>
-<p class="status" id="status" role="status">16 × 20 in fits the clear wall.</p>
-<p class="note">Dashed wall outline marks usable space. Furniture height is illustrative; its width and the frames are to scale.</p>
-<noscript><p>Enable JavaScript to compare frame sizes interactively.</p></noscript>
+<div class="bar"><h2>Your wall preview</h2><span class="badge">Drawn to scale</span></div>
+<div class="stage"><svg id="stage" viewBox="0 0 660 415" role="img" aria-labelledby="diagram-title diagram-desc"><title id="diagram-title">Poster placement above furniture</title><desc id="diagram-desc">Two posters shown to scale above a cabinet.</desc><defs><linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f8f2e7"/><stop offset="1" stop-color="#eae1d2"/></linearGradient><linearGradient id="wood" x2="1" y2="1"><stop stop-color="#8f674c"/><stop offset="1" stop-color="#6e4a36"/></linearGradient></defs><rect width="660" height="415" fill="#efe9dd"/><rect width="660" height="378" fill="url(#wall)"/><path d="M0 378H660" stroke="#dbd0c0"/><g id="drawing"></g></svg></div>
+<p class="status" id="status" role="status">Two posters fit the clear wall.</p>
+<p class="note">The dashed box is your usable wall space. Furniture width and pictures are to scale; furniture height is illustrative. The bottoms of the prints line up.</p>
+<noscript><p>Enable JavaScript to compare print sizes interactively.</p></noscript>
 </div></section>
-<div class="info"><article class="card"><h2>Measure the outside of the frame</h2><p>Print sizes are a starting point. When you check your wall, include the frame and mat. For a turntable, measure with the lid open and choose a gap that lets it clear the frame.</p></article><article class="card"><h2>Check from where you listen</h2><p>A bold album cover or band poster can read across the room. A fine-print tracklist works better close up. Tape a paper outline in place before committing.</p></article></div>
+<div class="info"><article class="card"><h2>Measure the frame, not just the print</h2><p>The listed size is the paper size. A frame or mat can add width, so check the outside dimensions before drilling. If you have a turntable, measure with its lid open.</p></article><article class="card"><h2>Try it with painter’s tape</h2><p>Cut paper to the outside size of each frame. Tape the shapes to the wall with the same gaps you used here, then step into the room. Move the paper until the row looks right.</p></article></div>
 </main>
-<footer><div class="wrap foot-inner"><span>Built by <a href="https://www.architeg-prints.com/">Architeg Prints</a></span><span>No account. No uploads.</span></div></footer>
+<footer><div class="wrap foot-inner"><span>Built by Architeg Prints</span><a href="https://www.architeg-prints.com/category/music-albums?utm_source=wall_scale&amp;utm_medium=referral&amp;utm_campaign=poster_calculator">Browse music posters <span aria-hidden="true">↗</span></a></div></footer>
 <script>
 'use strict';
 const by=id=>document.getElementById(id);
-const fields=['furniture','width','height','gap'];
-const presets=[[12,16],[16,20],[24,36]];
-const initial={furniture:48,width:60,height:42,gap:6};
-let values={...initial},unit='in',selected=1;
+const dimensions=['furniture','width','height','gap','spacing'];
+const presets=[[9,11],[11,14],[12,18],[16,20],[18,24],[20,30],[24,36]];
+const initial={furniture:60,width:72,height:44,gap:7,spacing:3};
+const newSlots=()=>[{size:3,land:false},{size:4,land:false},{size:2,land:false}];
+let values={...initial},unit='in',count=2,slots=newSlots();
 const factor=()=>unit==='cm'?2.54:1;
-const num=n=>Number((n*factor()).toFixed(2)).toString();
-const dimensions=([w,h])=>num(w)+' × '+num(h)+' '+unit;
-const frameSize=idx=>by('orientation').value==='landscape'?[...presets[idx]].reverse():presets[idx];
-const svg=(kind,attrs,text)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',kind);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));if(text)e.textContent=text;by('drawing').append(e);};
-function sync(){
- for(const id of fields){const field=by(id);field.min=id==='gap'?'0':String(factor());field.max=String(300*factor());field.value=num(values[id]);field.removeAttribute('aria-invalid');}
+const num=n=>(Math.round((n*factor()+1e-10)*100)/100).toString();
+const pair=s=>s.land?[...presets[s.size]].reverse():presets[s.size];
+const fmt=([w,h])=>num(w)+' × '+num(h)+' '+unit;
+const ns='http://www.w3.org/2000/svg';
+function svg(kind,attrs,text){
+ const e=document.createElementNS(ns,kind);
+ for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);
+ if(text)e.textContent=text;
+ by('drawing').append(e);return e;
+}
+const rect=(x,y,w,h,attrs)=>svg('rect',{x,y,width:w,height:h,...attrs});
+const label=(x,y,t,fill='#554b3c')=>svg('text',{x,y,'text-anchor':'middle',fill,'font-size':15,'font-family':'system-ui','font-weight':650},t);
+function renderSlots(){
+ const root=by('slots');root.replaceChildren();
+ for(let i=0;i<count;i++){
+  const row=document.createElement('div');row.className='slot';
+  const n=document.createElement('span');n.className='num';n.textContent=i+1;n.setAttribute('aria-hidden','true');
+  const sel=document.createElement('select');sel.id='size-'+i;sel.setAttribute('aria-label','Poster '+(i+1)+' size');
+  presets.forEach((p,j)=>sel.add(new Option(fmt(p),j)));
+  sel.value=slots[i].size;sel.addEventListener('change',()=>{slots[i].size=Number(sel.value);draw();});
+  const orient=document.createElement('select');orient.id='orient-'+i;orient.setAttribute('aria-label','Poster '+(i+1)+' orientation');
+  orient.add(new Option('Portrait','p'));orient.add(new Option('Landscape','l'));
+  orient.value=slots[i].land?'l':'p';orient.addEventListener('change',()=>{slots[i].land=orient.value==='l';draw();});
+  row.append(n,sel,orient);root.append(row);
+ }
+}
+function syncFields(){
+ for(const id of dimensions){
+  const field=by(id);field.min=id==='gap'||id==='spacing'?'0':String(factor());
+  field.max=String(300*factor());field.value=num(values[id]);field.removeAttribute('aria-invalid');
+ }
  document.querySelectorAll('.sym').forEach(e=>e.textContent='('+unit+')');
  for(const id of ['in','cm'])by(id).setAttribute('aria-pressed',String(id===unit));
+ showErrors();
 }
-function read(){
- const errs=[];
- for(const id of fields){
-  const field=by(id), n=field.valueAsNumber, ok=Number.isFinite(n)&&n>=Number(field.min)&&n<=Number(field.max);
-  if(ok){field.removeAttribute('aria-invalid');values[id]=n/factor();}else{field.setAttribute('aria-invalid','true');errs.push(id);}
- }
- by('error').hidden=!errs.length;
- by('error').textContent=errs.length?'Enter a valid measurement in the highlighted field. The preview keeps the last valid value.':'';
- draw();
+function updateCount(){
+ for(const b of document.querySelectorAll('[data-count]'))b.setAttribute('aria-pressed',String(Number(b.dataset.count)===count));
+ by('spacing-control').hidden=count<2;
+ by('spacing').disabled=count<2;
+ showErrors();renderSlots();draw();
+}
+function showErrors(){
+ const issue=dimensions.some(id=>!by(id).disabled&&by(id).getAttribute('aria-invalid')==='true');
+ by('error').hidden=!issue;
+ by('error').textContent=issue?'Check the highlighted measurement. The preview keeps the last valid value.':'';
+}
+function read(id){
+ const field=by(id), n=field.valueAsNumber, ok=Number.isFinite(n)&&n>=Number(field.min)&&n<=Number(field.max);
+ if(ok){field.removeAttribute('aria-invalid');values[id]=n/factor();}else{field.setAttribute('aria-invalid','true');}
+ showErrors();draw();
+}
+const tones=[['#263f3b','#e8c278','#f6e8cd'],['#b96046','#f8dfaf','#542d28'],['#33475c','#b9d1c5','#f6eada']];
+function artwork(x,y,w,h,i){
+ rect(x+3,y+4,w,h,{fill:'#442c23',opacity:.14,rx:1});
+ rect(x,y,w,h,{fill:'#342b24',rx:1});
+ const rim=Math.max(.4,Math.min(w,h)*.039);
+ const aw=w-2*rim,ah=h-2*rim,ax=x+rim,ay=y+rim;
+ const [bg,shape,detail]=tones[i];
+ rect(ax,ay,aw,ah,{fill:bg});
+ svg('circle',{cx:ax+aw*(i===1?.58:.5),cy:ay+ah*.44,r:Math.min(aw,ah)*.24,fill:shape,opacity:.94});
+ rect(ax+aw*.15,ay+ah*.76,aw*.7,ah*.028,{fill:detail,opacity:.9});
+ rect(ax+aw*.23,ay+ah*.85,aw*.54,ah*.016,{fill:detail,opacity:.73});
 }
 function draw(){
- const {furniture,width,height,gap}=values;
- const pairs=presets.map((_,i)=>frameSize(i)); const [sw,sh]=pairs[selected];
- const alpha=Math.min(552/Math.max(furniture,width,...pairs.map(p=>p[0])),288/Math.max(height,gap+Math.max(...pairs.map(p=>p[1]))));
- const cx=330,base=334; by('drawing').replaceChildren();
- const rect=(x,y,w,h,attrs)=>svg('rect',{x,y,width:w,height:h,...attrs});
- const label=(x,y,t,fill='#43506c')=>svg('text',{x,y,'text-anchor':'middle',fill,'font-size':14,'font-family':'system-ui','font-weight':650},t);
- rect(cx-width*alpha/2,base-height*alpha,width*alpha,height*alpha,{fill:'#ffffff78',stroke:'#69766f','stroke-width':1.5,'stroke-dasharray':'5 5'});
- rect(cx-furniture*alpha/2,base,furniture*alpha,35,{fill:'#26334b',rx:3});
- label(cx,392,num(furniture)+' '+unit+' furniture');
- pairs.map((p,i)=>[p,i]).sort(([a],[b])=>b[0]*b[1]-a[0]*a[1]).forEach(([[w,h],i])=>{
-  const active=i===selected; const fits=w<=width+1e-8&&h+gap<=height+1e-8;const color=active?(fits?'#1a43c6':'#9a401f'):'#7683a1';
-  rect(cx-w*alpha/2,base-(gap+h)*alpha,w*alpha,h*alpha,{fill:active?(fits?'#5378dc32':'#d4825c38'):'none',stroke:color,'stroke-width':active?3:1.5,'stroke-dasharray':active?'none':'6 5',rx:1});
-  if(active) label(cx,base-(gap+h)*alpha-10,dimensions([w,h]),color);
- });
- const dw=Math.max(0,sw-width), dh=Math.max(0,sh+gap-height), ok=dw<1e-8&&dh<1e-8;
+ const {furniture,width,height,gap,spacing}=values;
+ const pairs=slots.slice(0,count).map(pair);
+ const rowW=pairs.reduce((sum,p)=>sum+p[0],0)+(count-1)*spacing;
+ const rowH=Math.max(...pairs.map(p=>p[1]));
+ const s=Math.min(560/Math.max(furniture,width,rowW),271/Math.max(height,gap+rowH));
+ const cx=330,base=323;
+ by('drawing').replaceChildren();
+ rect(cx-width*s/2,base-height*s,width*s,height*s,{fill:'#fffaf44d',stroke:'#9d8e78','stroke-width':1.4,'stroke-dasharray':'5 5'});
+ let pos=cx-rowW*s/2;
+ pairs.forEach(([w,h],i)=>{artwork(pos,base-(gap+h)*s,w*s,h*s,i);pos+=(w+spacing)*s;});
+ const fx=cx-furniture*s/2,fw=furniture*s;
+ rect(fx+fw*.045,base+37,fw*.035,8,{fill:'#513c2d'});
+ rect(fx+fw*.92,base+37,fw*.035,8,{fill:'#513c2d'});
+ rect(fx,base+4,fw,33,{fill:'url(#wood)',rx:2});
+ rect(fx-1,base,fw+2,5,{fill:'#9d785c',rx:1});
+ svg('path',{d:'M'+(fx+fw/2)+' '+(base+9)+'v24',stroke:'#553a2c',opacity:.65});
+ label(cx,401,num(rowW)+' '+unit+' overall width'+(count>1?' · gaps included':''));
+ const dw=Math.max(0,rowW-width), dh=Math.max(0,rowH+gap-height), ok=dw<1e-8&&dh<1e-8;
  const adjustment=[dw>1e-8?num(dw)+' '+unit+' more width':'',dh>1e-8?num(dh)+' '+unit+' more height':''].filter(Boolean).join(' and ');
- const message=ok?dimensions([sw,sh])+' fits the clear wall.':dimensions([sw,sh])+' needs '+adjustment+'.';
+ const message=ok?(count===1?'The poster fits':'All '+count+' posters fit')+' the clear wall.':'This layout needs '+adjustment+'.';
  const status=by('status');status.textContent=message; status.classList.toggle('fail',!ok);
- by('diagram-desc').textContent=message+' Furniture width: '+num(furniture)+' '+unit+'.';
- document.querySelectorAll('.preset').forEach((button,i)=>{button.firstElementChild.textContent=dimensions(pairs[i]);button.setAttribute('aria-pressed',String(i===selected));});
+ by('diagram-desc').textContent=message+' '+num(rowW)+' '+unit+' overall width. From left to right: '+pairs.map(fmt).join('; ')+'.';
 }
-for(const id of fields)by(id).addEventListener('input',read);
-for(const id of ['in','cm'])by(id).addEventListener('click',()=>{if(unit!==id){unit=id;sync();by('error').hidden=true;draw();}});
-for(const button of document.querySelectorAll('.preset'))button.addEventListener('click',()=>{selected=Number(button.dataset.size);draw();});
-by('orientation').addEventListener('change',draw);
-by('reset').addEventListener('click',()=>{values={...initial};selected=1;unit='in';by('orientation').value='portrait';by('error').hidden=true;sync();draw();});
-sync();draw();
+for(const id of dimensions)by(id).addEventListener('input',()=>read(id));
+for(const id of ['in','cm'])by(id).addEventListener('click',()=>{if(unit!==id){unit=id;syncFields();renderSlots();draw();}});
+for(const button of document.querySelectorAll('[data-count]'))button.addEventListener('click',()=>{count=Number(button.dataset.count);updateCount();});
+by('reset').addEventListener('click',()=>{values={...initial};slots=newSlots();unit='in';count=2;syncFields();updateCount();});
+syncFields();updateCount();
 </script>
 </body></html>
