@@ -1,7 +1,9 @@
 # Wall Scale
 
-A free poster size and placement calculator. Compare 12 × 16, 16 × 20, and 24 × 36 inch frames above a record cabinet, desk, or sofa, on one scale. Enter the clear wall space, furniture width and hanging gap to check the fit in inches or centimeters.
+[Open the poster size and placement calculator](https://architeg.github.io/poster-size-calculator/).
 
-Open `index.html` in any modern browser. No installation, network requests, account, or uploads are needed.
+Plan one, two or three posters above a record cabinet, desk or sofa. Choose from seven standard print sizes, set each poster's orientation, and adjust the gaps. The scale drawing reports the total row width and shows whether it fits the available wall space.
 
-The preview compares outside-frame sizes; measure your actual frame before hanging it. Furniture height is illustrative. Built by Architeg Prints.
+Open `index.html` in a browser to use it locally. No build step or external dependencies. The preview uses nominal print sizes; check the actual outside frame measurements before hanging. Furniture height is illustrative; its width is to scale.
+
+Built by Architeg Prints.
